@@ -35,3 +35,8 @@
 - Нажимала на человека — открывается карточка с информацией
 - Кнопка "Назад" — возвращает к списку, поиск и вкладка сохранены
 - На странице деталей поиск скрыт
+
+<img width="511" height="392" alt="Info" src="https://github.com/user-attachments/assets/7e85d996-6163-4fd2-8162-01d9a5a5f2ff" />
+
+<img width="660" height="304" alt="Search" src="https://github.com/user-attachments/assets/ec3f2639-0462-49a1-839a-fb5b724511bb" />
+
